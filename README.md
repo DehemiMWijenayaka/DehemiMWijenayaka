@@ -5,7 +5,7 @@ I'm a Computing undergraduate and an aspiring Software Engineer focused on build
 ---
 
 ### 📌 A Quick Glimpse
-- 🎓 Finalizing my degree in Computing.
+- 🎓 Currently pursuing a **BSc (Hons) in Software Engineering** at CINEC Campus, Sri Lanka.
 - 💻 Building full-stack projects using modern JavaScript/TypeScript workflows.
 - 🛠️ Currently focusing on backend architectures and database management.
 - 🤝 Always open to collaborating on open-source or team projects.
