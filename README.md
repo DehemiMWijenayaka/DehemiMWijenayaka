@@ -38,15 +38,19 @@ I'm a Computing undergraduate and an aspiring Software Engineer focused on build
 
 ### 🚀 Projects I've Worked On
 
-#### 🔹 [Student Complaint Management System (SCMS)](https://github.com/DehemiMWijenayaka)
-A centralized web application created to streamline and track student issues efficiently.
+#### 🔹 [Student Complaint Management System (SCMS)](https://github.com/DehemiMWijenayaka) ![Status](https://img.shields.io/badge/Status-In%20Progress-yellow?style=flat-square)
+
+A centralized web application developed to simplify the process of submitting, managing, and tracking student complaints.
+
 - **Tech Stack:** React, TypeScript, Node.js, Express.js, MySQL
+- **Status:** In Progress
 
-#### 🔹 [Campus Boarding House Finder](https://github.com/DehemiMWijenayaka)
-A platform designed to help university students quickly discover and filter boarding places close to campus.
+#### 🔹 [Campus Boarding House Finder](https://github.com/DehemiMWijenayaka) ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+A platform designed to help university students discover and filter suitable boarding places near their campus.
+
 - **Tech Stack:** React, MongoDB
-
----
+- **Status:** Completed
 
 ### 📊 GitHub Activity
 
