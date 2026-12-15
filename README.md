@@ -62,20 +62,21 @@ Lanka Explorer is a Sri Lankan tourism website that showcases beautiful travel d
 - **Tech Stack:** HTML5,CSS3,Java Script
   
 
-### 📊 GitHub Activity
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DehemiMWijenayaka&show_icons=true&include_all_commits=true&count_private=false&theme=radical&hide_border=true" alt="Dehemi's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DehemiMWijenayaka&layout=compact&langs_count=8&theme=radical&hide_border=true" alt="Most Used Languages" width="48%" />
+  <img src="https://gitshine.com/api?username=DehemiMWijenayaka&show_icons=true&theme=radical&hide_border=true" width="49%" alt="GitHub Stats" />
+  <img src="https://gitshine.com/api/top-langs/?username=DehemiMWijenayaka&layout=compact&langs_count=8&theme=radical&hide_border=true" width="49%" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=DehemiMWijenayaka&theme=radical&hide_border=true" alt="GitHub Streak" width="70%" />
+  <img src="https://streak-stats.demolab.com?user=DehemiMWijenayaka&theme=radical&hide_border=true" width="70%" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DehemiMWijenayaka&theme=redical&hide_border=true" alt="GitHub Contribution Graph" width="100%" />
+  <img src="https://gitshine.com/graph?username=DehemiMWijenayaka&theme=redical&hide_border=true&radius=15" width="100%" alt="GitHub Contribution Graph" />
 </p>
+
 
 
 ### 📫 Let's Connect
