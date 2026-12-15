@@ -53,6 +53,13 @@ A web application developed to help university students discover suitable boardi
 - **Project Type:** Group Project
 - **Tech Stack:** React, Node.js, Express.js, MongoDB
 - **My Contribution:** Developed backend APIs for boarding-house listings, search and filtering, favorites, and user reviews. Also managed feature branches and submitted pull requests for integrating these features into the project.
+
+#### 🔹 [Lanka Explorer](https://dehemimwijenayaka.github.io/lanka-explorer/) ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+Lanka Explorer is a Sri Lankan tourism website that showcases beautiful travel destinations across Sri Lanka. It helps users explore popular attractions, discover new places, and learn about the island’s natural beauty and cultural heritage through a user-friendly interface.
+
+- **Project Type:** individual project
+- **Tech Stack:** HTML5,CSS3,Java Script
   
 ### 📊 GitHub Activity
 
