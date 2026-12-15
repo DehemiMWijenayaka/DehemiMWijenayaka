@@ -44,7 +44,7 @@ A team-based web application developed to simplify the process of submitting, ma
 
 - **Project Type:** Group Project
 - **Tech Stack:** React, TypeScript, Node.js, Express.js, MySQL
-- **My Contribution:** Add your contribution here
+- **My Contribution:** mplemented authentication and frontend–backend API integration, configured the admin user and database setup, resolved frontend dependency issues, and supported team collaboration by reviewing, merging, and integrating pull requests.
 
 #### 🔹 [Campus Boarding House Finder](https://github.com/DehemiMWijenayaka) ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
 
