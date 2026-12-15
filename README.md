@@ -38,7 +38,7 @@ I'm a Computing undergraduate and an aspiring Software Engineer focused on build
 
 ### 🚀 Projects I've Worked On
 
-#### 🔹 [Student Complaint Management System (SCMS)](https://github.com/mrthamitha/SCMS) ![Status](https://img.shields.io/badge/Status-In%20Progress-yellow?style=flat-square)
+#### 🔹 [Student Complaint Management System (SCMS)](https://github.com/mrthamitha/SCMS) ![Status](https://img.shields.io/badge/Status-In%20Progress-yellow?style=flat-square) ![Repository](https://img.shields.io/badge/Repository-Private-lightgrey?style=flat-square)
 
 A team-based web application developed to simplify the process of submitting, managing, and tracking student complaints.
 
